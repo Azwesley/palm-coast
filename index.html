@@ -12,9 +12,10 @@
 <meta property="og:image" content="https://azwesley.github.io/palm-coast/cover.jpg">
 <meta property="og:type" content="website">
 <title>落日狂城 · PALM COAST</title>
+<link rel="preload" href="game.js?v=6e1a1f5a5" as="script" fetchpriority="high">
 <link rel="icon" type="image/png" href="icon.png">
 <link rel="apple-touch-icon" href="icon.png">
-<link rel="stylesheet" href="game.css?v=a9710a298">
+<link rel="stylesheet" href="game.css?v=6e1a1f5a5">
 </head>
 <body>
 <main id="stage">
@@ -70,8 +71,33 @@
  </div>
  <div id="panel" hidden><div id="menu"></div></div>
  <div id="notice" role="status" hidden></div>
- <div id="boot"><i class="sunset"></i><h1>落日狂城</h1><b>PALM COAST</b><div class="bar"><i></i></div></div>
+ <div id="boot"><i class="sunset"></i><h1>落日狂城</h1><b>PALM COAST</b><div class="bar"><i></i></div>
+   <div id="slowLoad" role="status" hidden>城市仍在加载中<button onclick="location.reload()">重新加载</button></div>
+   <noscript>请启用 JavaScript 后重新加载。</noscript>
+ </div>
  <div id="fallback" hidden><strong>城市加载中断</strong><span id="why">需要支持 WebGL 2 的浏览器</span><button id="retryBoot" class="yellow" onclick="location.reload()">重新加载</button></div>
 </main>
-<script src="game.js?v=a9710a298"></script>
+<script>
+(() => {
+ const boot = document.getElementById('boot');
+ const wait = setTimeout(() => {
+   if (!boot.hidden) document.getElementById('slowLoad').hidden = false;
+ }, 12000);
+ function failed() {
+   clearTimeout(wait);
+   if (boot.hidden) return;
+   boot.hidden = true;
+   document.getElementById('why').textContent = '游戏资源加载失败，请检查网络连接';
+   document.getElementById('fallback').hidden = false;
+ }
+ window.addEventListener('error', e => {
+   if (e.target === document.getElementById('engine')) failed();
+ }, true);
+ document.addEventListener('DOMContentLoaded', () => {
+   clearTimeout(wait);
+   if (!boot.hidden) failed();
+ }, {once:true});
+})();
+</script>
+<script id="engine" defer src="game.js?v=6e1a1f5a5" fetchpriority="high"></script>
 </body></html>

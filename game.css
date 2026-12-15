@@ -175,6 +175,9 @@ i{font-style:normal;display:block}
 #boot,#fallback{z-index:15;background:#101a20;display:flex;flex-direction:column;justify-content:center;align-items:center;gap:12px}
 #boot h1{font-size:42px;line-height:1;margin:0;font-weight:1000;font-style:italic}
 #boot b{font:bold italic 14px Arial,sans-serif;color:var(--gold)}
+#slowLoad{display:flex;align-items:center;gap:14px;font-size:14px;color:#dbe5e5}
+#slowLoad button{min-height:40px;padding:0 9px;color:var(--gold);font-size:14px}
+#retryBoot{padding:0 17px;min-height:43px;border-radius:6px}
 .bar{position:relative;width:160px;height:3px;background:#fff3;overflow:hidden;margin-top:15px}
 .bar i{width:45%;height:3px;background:var(--gold);animation:load 1.2s ease infinite}
 @keyframes load{from{transform:translateX(-100%)}to{transform:translateX(225%)}}
