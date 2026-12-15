@@ -6,16 +6,16 @@
 <meta name="theme-color" content="#11181b">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
-<meta name="description" content="落日狂城，棕榈海岸的双岛驾驶冒险。开跑车越过逐日大桥，或下车逛逛夜市。">
+<meta name="description" content="落日狂城，棕榈海岸的双岛冒险。在海边寻找一盘遗失的磁带，或开跑车越过逐日大桥。">
 <meta property="og:title" content="落日狂城 · PALM COAST">
 <meta property="og:description" content="26 款座驾，双岛自由驾驶。来逐日大桥挑战我的最快纪录。">
 <meta property="og:image" content="https://azwesley.github.io/palm-coast/cover.jpg">
 <meta property="og:type" content="website">
 <title>落日狂城 · PALM COAST</title>
-<link rel="preload" href="game.js?v=6e1a1f5a5" as="script" fetchpriority="high">
+<link rel="preload" href="game.js?v=899145024" as="script" fetchpriority="high">
 <link rel="icon" type="image/png" href="icon.png">
 <link rel="apple-touch-icon" href="icon.png">
-<link rel="stylesheet" href="game.css?v=6e1a1f5a5">
+<link rel="stylesheet" href="game.css?v=899145024">
 </head>
 <body>
 <main id="stage">
@@ -28,7 +28,8 @@
   </div>
   <div id="cash"><span id="wallet">$0</span><span id="gain"></span></div>
   <div id="wanted" hidden><span></span><i></i><b></b></div>
-  <button id="featured" class="button" data-act="featured" title="开始挑战"><i data-i="flag"></i><div><small id="event-kind">街头计时</small><b id="event-name">逐日大桥</b></div><i data-i="chevron-right"></i></button>
+  <button id="featured" class="button" data-act="featured" title="任务详情"><i id="eventIcon" data-i="flag"></i><div><small id="event-kind">街头计时</small><b id="event-name">逐日大桥</b></div><i data-i="chevron-right"></i></button>
+  <button id="talk" hidden data-act="talk" class="yellow"><i data-i="circle-play"></i><span id="talkText">交谈</span></button>
   <div id="navLabel" hidden><i data-i="map-pin"></i><b></b><span></span><button data-act="cancelNav" aria-label="结束导航" title="结束导航"><i data-i="x"></i></button></div>
   <div id="stopwatch" hidden><span id="raceTime"></span><strong id="raceInfo"></strong><b id="raceLead"></b></div>
   <div id="tools" class="row">
@@ -99,5 +100,5 @@
  }, {once:true});
 })();
 </script>
-<script id="engine" defer src="game.js?v=6e1a1f5a5" fetchpriority="high"></script>
+<script id="engine" defer src="game.js?v=899145024" fetchpriority="high"></script>
 </body></html>

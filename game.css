@@ -40,6 +40,18 @@ i{font-style:normal;display:block}
 #featured i:last-child{margin-left:auto;width:16px}
 #featured small{font-weight:600;display:block;font-size:10.5px;color:var(--gold)}
 #featured b{font-size:15px;margin-top:1px;display:block}
+#talk{position:absolute;bottom:calc(var(--bottom) + 20px);left:50%;transform:translateX(-50%);display:flex;align-items:center;min-height:46px;padding:0 19px;border-radius:7px;z-index:3;font-size:15px;box-shadow:0 3px 15px #0004}
+#talk i{width:20px;height:20px}
+#panel.dialogue{background:linear-gradient(0deg,#060e18bd,transparent 67%);align-items:flex-end}
+.dialogue #menu,.epilogue #menu{width:610px}
+.speech{font-size:17px;line-height:1.64;font-weight:500;color:#fff7e7;margin:0}
+.dialogue .menu-head h2,.epilogue .menu-head h2{color:var(--gold)}
+@container(max-height:430px){
+ .dialogue .menu-body,.epilogue .menu-body{padding:8px 15px}
+ .speech{font-size:14px;line-height:1.48}
+ #talk{min-height:41px;font-size:14px;padding:0 13px;bottom:var(--bottom)}
+ .epilogue .menu-foot button{padding:0 9px;font-size:13px}
+}
 #navLabel{display:flex;align-items:center;gap:8px;padding:6px 9px;background:#15191ade}
 #navLabel i{width:16px;height:16px}
 #navLabel b{color:var(--gold)}
