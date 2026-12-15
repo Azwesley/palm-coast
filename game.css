@@ -315,3 +315,19 @@ i{font-style:normal;display:block}
  .result .menu-foot{gap:6px;flex-wrap:nowrap}
  .result .menu-foot button{font-size:13px;padding:0 9px;flex:1}
 }
+
+#panel.photo{background:none;pointer-events:none;padding:0}
+#panel.photo #menu{display:block;width:100%;height:100%;pointer-events:none;background:transparent;overflow:visible;border-radius:0;box-shadow:none}
+#panel.photo button{pointer-events:auto;color:white;min-width:40px;min-height:40px}
+#panel.photo button:active{background:#ffc65354}
+.shooting #world{cursor:grab}
+.photo-top,.photo-bar,.shutter{position:absolute;display:flex;align-items:center;gap:4px;background:#0c151cce;border:1px solid #ffffff30;border-radius:99px;backdrop-filter:blur(8px)}
+.photo-top{top:var(--top);left:var(--left)}
+.photo-bar{bottom:var(--bottom);left:var(--left);padding:1px 4px}
+.photo-top span{font:800 italic 11px/1 Arial;color:#e8ede9;margin:0 5px}
+#panel.photo .shutter{right:var(--right);top:50%;transform:translateY(-50%);width:62px;height:62px;border:4px solid #fff;box-shadow:0 1px 18px #0004}
+#panel.photo .shutter i{width:27px;height:27px}
+#toneChoice{gap:6px;font-size:13px;padding:0 12px}
+
+.climate{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-bottom:12px}
+.climate button{padding:0 10px}
