@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+<meta name="theme-color" content="#11181b">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="description" content="落日狂城，棕榈海岸的双岛驾驶冒险。开跑车越过逐日大桥，或下车逛逛夜市。">
+<meta property="og:title" content="落日狂城 · PALM COAST">
+<meta property="og:description" content="双岛、海风、十三辆车。来跑一趟逐日大桥。">
+<meta property="og:image" content="https://azwesley.github.io/palm-coast/cover.jpg">
+<meta property="og:type" content="website">
+<title>落日狂城 · PALM COAST</title>
+<link rel="icon" type="image/png" href="icon.png">
+<link rel="apple-touch-icon" href="icon.png">
+<link rel="stylesheet" href="game.css?v=017d0ad70">
+</head>
+<body>
+<main id="stage">
+ <canvas id="world" tabindex="0" aria-label="落日狂城 3D 城市"></canvas>
+ <div id="shade"></div>
+ <div id="hud" hidden>
+  <div id="place">
+   <i class="sunset" aria-hidden="true"></i>
+   <div><strong id="district">棕榈海岸</strong><span id="local"><b id="hour">17:45</b><i></i><b id="weather">日落</b></span></div>
+  </div>
+  <div id="cash"><span id="wallet">$0</span><span id="gain"></span></div>
+  <div id="wanted" hidden><span></span><i></i><b></b></div>
+  <button id="featured" class="button" data-act="featured" title="开始挑战"><i data-i="flag"></i><div><small id="event-kind">街头计时</small><b id="event-name">逐日大桥</b></div><i data-i="chevron-right"></i></button>
+  <div id="navLabel" hidden><i data-i="map-pin"></i><b></b><span></span><button data-act="cancelNav" aria-label="结束导航" title="结束导航"><i data-i="x"></i></button></div>
+  <div id="stopwatch" hidden><span id="raceTime"></span><strong id="raceInfo"></strong><b id="raceLead"></b></div>
+  <div id="tools" class="row">
+   <button data-act="jobs" class="glass" title="任务" aria-label="任务"><i data-i="flag"></i></button>
+   <button data-act="garage" class="glass" title="车库" aria-label="车库"><i data-i="car-front"></i></button>
+   <button data-act="share" class="glass" title="分享" aria-label="分享"><i data-i="share-2"></i></button>
+   <button data-act="pause" class="glass" title="暂停" aria-label="暂停"><i data-i="pause"></i></button>
+  </div>
+  <div id="banner" hidden></div>
+  <div id="substatus" hidden></div>
+  <div id="count" hidden></div>
+  <button id="mapbtn" data-act="map" aria-label="地图" title="地图"><canvas id="radar" width="340" height="340"></canvas></button>
+  <div id="travel"><span id="vehicle">暮光 GT</span><b id="miles"></b></div>
+  <div id="speed">
+    <div id="dash"><span id="gear">N</span><span id="digits">000</span><small>KM/H</small></div>
+    <div id="boostline"><i data-i="zap"></i><div><b id="juice"></b></div></div>
+  </div>
+  <div id="action" class="row">
+   <button data-act="sound" id="sound" title="音效" aria-label="音效" class="glass"><i data-i="volume-2"></i></button>
+   <button data-act="camera" title="视角" aria-label="视角" class="glass"><i data-i="switch-camera"></i></button>
+   <button data-act="enter" title="下车" aria-label="下车" class="glass" id="enter"><i data-i="log-out"></i></button>
+  </div>
+  <div id="pads">
+   <div id="steer">
+    <button data-key="left" class="pad" aria-label="左转" title="左转"><i data-i="chevron-left"></i></button>
+    <button data-key="right" class="pad" aria-label="右转" title="右转"><i data-i="chevron-right"></i></button>
+   </div>
+   <div id="feet">
+    <button data-key="reverse" class="pad" aria-label="刹车及倒车"><i data-i="chevrons-down"></i></button>
+    <button data-key="drive" class="pad" aria-label="油门"><i data-i="chevrons-up"></i></button>
+    <button data-key="drift" class="pad small" aria-label="漂移"><i data-i="wind"></i></button>
+    <button data-key="boost" class="pad small" aria-label="氮气"><i data-i="zap"></i></button>
+   </div>
+   <div id="stick" aria-label="步行方向"><span></span></div>
+   <div id="legs">
+     <button data-key="jump" class="pad" aria-label="跳跃"><i data-i="arrow-up-from-line"></i></button>
+     <button data-key="sprint" class="pad" aria-label="奔跑"><i data-i="footprints"></i></button>
+   </div>
+  </div>
+ </div>
+ <div id="panel" hidden><div id="menu"></div></div>
+ <div id="notice" role="status" hidden></div>
+ <div id="boot"><i class="sunset"></i><h1>落日狂城</h1><b>PALM COAST</b><div class="bar"><i></i></div></div>
+ <div id="fallback" hidden><strong>城市加载中断</strong><span id="why">需要支持 WebGL 2 的浏览器</span><button id="retryBoot" class="yellow" onclick="location.reload()">重新加载</button></div>
+</main>
+<script src="game.js?v=017d0ad70"></script>
+</body></html>
