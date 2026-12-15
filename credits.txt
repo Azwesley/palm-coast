@@ -1,7 +1,14 @@
 落日狂城 · PALM COAST
 
 本作是原创网页游戏。车名及相关标识归各自权利人所有，游戏无厂商赞助或授权背书。
-车身几何与城市为程序化建模，车辆性能为游戏内调校。外观参考了实车摄影。照片没有打包进游戏。
+城市与大部分车辆为程序化建模，车辆性能为游戏内调校。外观参考了实车摄影。照片没有打包进游戏。
+
+暮光 GT / Car Concept
+Model by Eric Chadwick, © 2024 Darmstadt Graphics Group GmbH.
+https://github.com/KhronosGroup/glTF-Sample-Assets/tree/main/Models/CarConcept
+Creative Commons Attribution 4.0 International
+https://creativecommons.org/licenses/by/4.0/
+Changes include mesh reduction, wheel alignment, scaling and conversion, replacement materials, new lighting and animation. No original texture maps, trademark graphics or license plate supplied with the model are used.
 
 3D head / skin
 Creative Commons Licence
@@ -32,6 +39,28 @@ https://images.unsplash.com/photo-1492144534655-ae79c964c9d7
 https://images.unsplash.com/photo-1544636331-e26879cd4d9b
 
 Web libraries and notices
+fflate
+MIT License
+
+Copyright (c) 2023 Arjun Barrett
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
 
 three
 The MIT License
