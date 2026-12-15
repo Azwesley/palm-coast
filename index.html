@@ -8,14 +8,14 @@
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <meta name="description" content="落日狂城，棕榈海岸的双岛冒险。在海边寻找一盘遗失的磁带，或开跑车越过逐日大桥。">
 <meta property="og:title" content="落日狂城 · PALM COAST">
-<meta property="og:description" content="26 款座驾，双岛自由驾驶。来逐日大桥挑战我的最快纪录。">
+<meta property="og:description" content="海岸电台的最后一夜，你决定故事的结局。沙滩跨栏、日落海钓、26 辆车与双岛街头赛等你来挑战。">
 <meta property="og:image" content="https://azwesley.github.io/palm-coast/cover.jpg">
 <meta property="og:type" content="website">
 <title>落日狂城 · PALM COAST</title>
-<link rel="preload" href="game.js?v=da6728d3f" as="script" fetchpriority="high">
+<link rel="preload" href="game.js?v=488b63618" as="script" fetchpriority="high">
 <link rel="icon" type="image/png" href="icon.png">
 <link rel="apple-touch-icon" href="icon.png">
-<link rel="stylesheet" href="game.css?v=da6728d3f">
+<link rel="stylesheet" href="game.css?v=488b63618">
 </head>
 <body>
 <main id="stage">
@@ -41,6 +41,12 @@
   <div id="banner" hidden></div>
   <div id="substatus" hidden></div>
   <div id="count" hidden></div>
+  <section id="activityHUD" hidden>
+   <div class="sportTitle"><strong id="sportName"></strong><b id="sportDetail"></b></div>
+   <div class="sportReadout"><b id="sportStat"></b><small id="sportRecord"></small></div>
+   <div id="meter"><div class="range"><i id="meterFill"></i></div><span id="meterLabel"></span></div>
+   <button id="sportPad" data-key="sport"><i id="sportGlyph"></i><b id="sportVerb"></b></button>
+  </section>
   <button id="mapbtn" data-act="map" aria-label="地图" title="地图"><canvas id="radar" width="340" height="340"></canvas></button>
   <div id="travel"><span id="vehicle">暮光 GT</span><b id="miles"></b></div>
   <div id="speed">
@@ -100,5 +106,5 @@
  }, {once:true});
 })();
 </script>
-<script id="engine" defer src="game.js?v=da6728d3f" fetchpriority="high"></script>
+<script id="engine" defer src="game.js?v=488b63618" fetchpriority="high"></script>
 </body></html>
