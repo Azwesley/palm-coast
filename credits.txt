@@ -19,7 +19,7 @@ Please remember: Do what you want with the files, but always mention where you g
 
 Source https://github.com/mrdoob/three.js/tree/r172/examples/models/gltf/LeePerrySmith
 License https://creativecommons.org/licenses/by/3.0/
-Changes include removal of the shoulders, rescaling and contour adjustments, UV remapping for the engine, new hair, accessories and a stylized body.
+Changes include removal of the shoulders, rescaling and contour adjustments, UV orientation, texture retouching, separate eyes, new hair, accessories and stylized bodies. The same licensed facial scan was adapted for the lead and two story characters.
 
 Environment
 Poly Haven · CC0 · https://polyhaven.com/license

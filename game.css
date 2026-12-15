@@ -337,6 +337,8 @@ i{font-style:normal;display:block}
 #panel.garage {touch-action:none;cursor:grab;pointer-events:auto}
 #panel.garage:active {cursor:grabbing}
 #panel.garage #menu{cursor:default}
+#panel.garage.showcase{background:none}
+#panel.garage.showcase #menu,#panel.garage.showcase .orbit-dock{visibility:hidden;pointer-events:none}
 .orbit-dock{position:absolute;right:max(16px,env(safe-area-inset-right));bottom:max(14px,env(safe-area-inset-bottom));display:flex;gap:1px;align-items:center;background:#0e161de0;box-shadow:0 5px 18px #0003;border:1px solid #ffffff30;color:#fdfbf3;overflow:hidden;border-radius:30px;pointer-events:auto}
 .orbit-dock button{font:600 13px/1 system-ui;height:39px;min-width:39px;padding:0 11px;background:transparent;border:0;color:inherit}
 .orbit-dock button:first-child,.orbit-dock button:last-child{font-size:21px}
