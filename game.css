@@ -270,10 +270,48 @@ i{font-style:normal;display:block}
  #notice,.touch #notice{top:auto;bottom:calc(var(--bottom) + 48px);font-size:11px}
 }
 
-#panel.garage {touch-action:none;cursor:grab}
+#stage.cabin #speed{display:none}
+#panel.garage {touch-action:none;cursor:grab;pointer-events:auto}
 #panel.garage:active {cursor:grabbing}
 #panel.garage #menu{cursor:default}
 .orbit-dock{position:absolute;right:max(16px,env(safe-area-inset-right));bottom:max(14px,env(safe-area-inset-bottom));display:flex;gap:1px;align-items:center;background:#0e161de0;box-shadow:0 5px 18px #0003;border:1px solid #ffffff30;color:#fdfbf3;overflow:hidden;border-radius:30px;pointer-events:auto}
 .orbit-dock button{font:600 13px/1 system-ui;height:39px;min-width:39px;padding:0 11px;background:transparent;border:0;color:inherit}
 .orbit-dock button:first-child,.orbit-dock button:last-child{font-size:21px}
 .orbit-dock button:active{background:#ffffff20}
+
+.garage .menu-foot{display:grid;grid-template-columns:44px 1fr 1.24fr;gap:8px}
+.garage .menu-foot button{padding:0 7px;min-width:0;white-space:nowrap}
+.garage .menu-foot button:nth-child(2):last-child{grid-column:2/4}
+@container (max-height:420px){
+ .garage .menu-foot{gap:6px;grid-template-columns:38px 1fr 1.27fr}
+ .garage .menu-foot button{font-size:13px;padding:0 5px;gap:6px}
+ .garage .menu-foot button i{width:17px}
+ .garage .menu-body{padding-top:6px;padding-bottom:6px}
+ .garage .swatches{margin-top:11px}
+ .garage .garage-name{font-size:16px}
+ .garage .statbar{height:19px}
+}
+@container (max-height:354px){
+ .garage .menu-head,.garage .menu-foot{padding-top:5px;padding-bottom:5px}
+ .garage .meta{margin:0 0 4px !important}
+ .garage .statbar{height:17px;font-size:12px}
+ .garage .swatches{margin-top:9px;gap:6px}
+ .garage .swatches button{height:20px}
+ .garage .menu-foot button{height:36px}
+ .garage .menu-body{padding:6px 14px 6px}
+}
+@container (max-width:680px){
+ .garage .menu-foot button i:not(:only-child){display:none}
+ .garage .menu-foot .yellow i{display:none}
+ .garage .garage-name{font-size:14px}
+}
+
+.raceboard>div{display:grid;grid-template-columns:28px 1fr auto;text-align:left;padding:7px 12px 7px 10px;border-bottom:1px solid var(--line);color:#d2d8d5;font-size:13px}
+.raceboard .me{color:#ffdd74;background:#ffffff0b}
+.raceboard b{font:900 italic 14px Arial}
+.raceboard span{font:600 12px/18px system-ui}
+@container (max-height:435px){
+ .raceboard>div{padding:3px 9px}
+ .result .menu-foot{gap:6px;flex-wrap:nowrap}
+ .result .menu-foot button{font-size:13px;padding:0 9px;flex:1}
+}
