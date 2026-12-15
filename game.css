@@ -331,3 +331,26 @@ i{font-style:normal;display:block}
 
 .climate{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-bottom:12px}
 .climate button{padding:0 10px}
+
+@container (max-height:455px){
+ #panel.pause #menu{width:min(650px,100%)}
+ #panel.pause .grid{grid-template-columns:repeat(4,minmax(0,1fr));gap:6px}
+ #panel.pause .grid button{justify-content:center;gap:6px;padding:0 6px;font-size:13px}
+ #panel.pause .grid button i,#panel.pause .grid button svg{width:17px;height:17px}
+ #panel.pause .menu-head,#panel.pause .menu-foot,#panel.hours .menu-head,#panel.hours .menu-foot{padding:6px 16px}
+ #panel.hours .menu-body{display:grid;grid-template-columns:1fr 1fr;column-gap:13px}
+ #panel.hours .climate{grid-column:span 2}
+ #panel.hours .select-line{gap:5px}
+}
+@container (max-height:355px){
+ #panel.pause .menu-body{padding:4px 13px}
+ #panel.pause .stats{padding:2px 0 7px}
+ #panel.pause .grid button{height:35px}
+ #panel.pause .menu-foot button,#panel.hours .menu-foot button{height:34px}
+ #panel.pause .grid{gap:5px}
+ #panel.pause .stats b{font-size:16px}
+}
+@container (max-width:606px){
+ #panel.pause .grid button{font-size:12px}
+ #panel.pause .grid button i{display:none}
+}
