@@ -132,6 +132,12 @@ i{font-style:normal;display:block}
 .select-line small{display:block;font-weight:450;color:#b3bfbb;font-size:12px;margin-top:3px}
 .select-line .right{color:#ffe79e}
 .select-line.chosen{color:var(--gold);background:#ffffff0b}
+.marques{flex:none;display:grid;grid-template-columns:repeat(4,1fr) 1.25fr 1fr 1fr;padding:0 12px;background:#172126;border-bottom:1px solid #ffffff16}
+.marques button{color:#d2dddf;font-size:14px;min-height:43px;white-space:nowrap;padding:0 3px;font-weight:600;border-bottom:3px solid transparent}
+.marques button[aria-pressed="true"]{color:var(--gold);border-color:currentColor}
+.marques button:focus-visible,.marques button:hover{background:#ffffff0d}
+#panel.brands .menu-body{padding-top:1px}
+@media(max-height:380px){.marques button{min-height:36px;font-size:13px}.marques{padding:0 7px}}
 .grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}
 .grid button{width:100%;justify-content:flex-start;font-size:14px}
 .controls{display:flex;gap:8px;padding:6px 0}
